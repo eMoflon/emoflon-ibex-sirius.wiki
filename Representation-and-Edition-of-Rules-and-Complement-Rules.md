@@ -3,7 +3,7 @@
 ## Meaning of graphic elements
 * Rectangular elements are nodes, i.e. object variable patterns as named in the TGG meta-model. There are two types of nodes, source and target nodes
 * Hexagon shaped elements are correspondences
-* A green element represent an element with the ´++´ operator assigned to it, while black color means no operator assigned
+* A green element represent an element with the `++` operator assigned to it, while black color means no operator assigned
 * Elements with dashed border represents global elements, i.e. elements that are defined in other (parent) rules
 
 ## Creation tools
