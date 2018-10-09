@@ -1,2 +1,3 @@
+![](https://raw.githubusercontent.com/eMoflon/emoflon-ibex-sirius/master/docs/pictures/sync.png)
 * Changes to the code of a TGG-file also update the corresponding diagrams **after saving** changes
 * Changes to a diagram also update the corresponding TGG file, i.e. **after saving** the diagram changes, if necessary, code is automatically deleted and/or new code is generated and inserted into the TGG-file
