@@ -27,7 +27,7 @@ Note: This tool is only available if the global view layer is enabled (default o
 * Tools in the Sirius toolbar
 	* **Arrange All**: This is the first tool (left to right) in the Sirius toolbar. It triggers the auto-layout function to rearrenge all the elements in the diagram
 	* **Open current TGG-Project**: Opens the diagram of the current TGG-Project
-![](https://raw.githubusercontent.com/eMoflon/emoflon-ibex-sirius/master/docs/pictures/toolbar.png)
+![](https://raw.githubusercontent.com/eMoflon/emoflon-ibex-sirius/master/docs/pictures/toolbar.PNG)
 * Duoble-click on a local node or edge: Change the operator of the element, hence its color.
 * Double-click on a global node: Triggers the "Go to Definiton of Global Element" tool on that global node.
 * Reconnect link: You can reconnect the start and end nodes of a link edge. To do this, click on the link, then drag and drop the start or end of the edge (black dot) to its new start/end node.
