@@ -1,1 +1,1 @@
-![tgg](https://raw.githubusercontent.com/eMoflon/emoflon-ibex-sirius/master/docs/pictures/tggProject.png)
+![tgg](https://raw.githubusercontent.com/eMoflon/emoflon-ibex-sirius/master/docs/pictures/tggProjectAndTools.png)
