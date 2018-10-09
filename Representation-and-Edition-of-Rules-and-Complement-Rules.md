@@ -16,17 +16,17 @@
 Note: This tool is only available if the global view layer is enabled (default option).
 
 ## Edition tools
-* Open with Xtext Editor: Opens the TGG-code of an element with a Xtext embedded editor, where you can directly modify it.
+* **Open with Xtext Editor**: Opens the TGG-code of an element with a Xtext embedded editor, where you can directly modify it.
 Note: This tool can only be used on local nodes and local correspondences.
 
 ## Navigation tools
-* Go to Definiton of Global Element: Opens the diagram of the rule where the global element was defined in. If the global element were defined in more than one rule, then you will be asked to choose where to navigate to.
+* **Go to Definiton of Global Element**: Opens the diagram of the rule where the global element was defined in. If the global element were defined in more than one rule, then you will be asked to choose where to navigate to.
 Note: This tool is only available if the global view layer is enabled (default option).
 
 ## Other tools and actions
 * Tools in the Sirius toolbar
-	* Arrange All: This is the first tool (left to right) in the Sirius toolbar. It triggers the auto-layout function to rearrenge all the elements in the diagram
-	* Open current TGG-Project: Opens the diagram of the current TGG-Project
+	* **Arrange All**: This is the first tool (left to right) in the Sirius toolbar. It triggers the auto-layout function to rearrenge all the elements in the diagram
+	* **Open current TGG-Project**: Opens the diagram of the current TGG-Project
 ![](https://raw.githubusercontent.com/eMoflon/emoflon-ibex-sirius/master/docs/pictures/toolbar.png)
 * Doble-click on a local node or edge: Change the operator of the element, hence its color.
 * Double-click on a global node: Triggers the "Go to Definiton of Global Element" tool on that global node.
